@@ -1,0 +1,7 @@
+node_modules/
+*.log
+*.tar.gz
+transcripts/
+wallet.json
+.env
+.DS_Store
