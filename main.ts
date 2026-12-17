@@ -37,7 +37,7 @@ const PROBE_MAX_CONCURRENT = 2;
 const PROBE_SLIPPAGE_BPS = 300;
 
 /** Scalp leg: SOL per entry (also capped by 1% of the coin's real reserve). */
-const SCALP_LAMPORTS = 200_000_000;
+const SCALP_LAMPORTS = 150_000_000;
 const SCALP_MIN_RESERVE_SOL = 20;
 const SCALP_MAX_RESERVE_SOL = 65;
 const SCALP_MIN_AGE_SLOTS = 150;
@@ -60,7 +60,7 @@ const SCALP_MAX_HOLD_SLOTS = 600;
 const SCALP_COOLDOWN_SLOTS = 400;
 const SCALP_MAX_PER_COIN = 1;
 /** The scalp leg stops for good once its realised PnL is under minus this. */
-const SCALP_LOSS_BUDGET_LAMPORTS = 150_000_000;
+const SCALP_LOSS_BUDGET_LAMPORTS = 60_000_000;
 /** ...or once the whole run is this far in profit with the probes done. */
 const LOCK_PROFIT_LAMPORTS = 20_000_000;
 
