@@ -56,7 +56,7 @@ const SCALP_TAKE_PROFIT = 0.03;
 const SCALP_TP_SLIPPAGE_BPS = 100;
 /** Exit when selling now would return less than cost * (1 - SCALP_STOP_LOSS). */
 const SCALP_STOP_LOSS = 0.1;
-const SCALP_MAX_HOLD_SLOTS = 600;
+const SCALP_MAX_HOLD_SLOTS = 250;
 const SCALP_COOLDOWN_SLOTS = 400;
 const SCALP_MAX_PER_COIN = 1;
 /** The scalp leg stops for good once its realised PnL is under minus this. */
