@@ -62,7 +62,7 @@ const SCALP_MAX_PER_COIN = 1;
 /** The scalp leg stops for good once its realised PnL is under minus this. */
 const SCALP_LOSS_BUDGET_LAMPORTS = 60_000_000;
 /** ...or once the whole run is this far in profit with the probes done. */
-const LOCK_PROFIT_LAMPORTS = 20_000_000;
+const LOCK_PROFIT_LAMPORTS = 8_000_000;
 
 // ---------------------------------------------------------------- state
 
